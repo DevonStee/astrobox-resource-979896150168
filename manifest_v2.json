@@ -58,6 +58,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ANIME BIG NAME",
+        "description": "ANIME BIG NAME — anime title card, big black-and-white type\nNo detailed description, sorry~\nChanged the screen-on animation (removed it, so there's no animation now) and added the Pro version\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nTo see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
